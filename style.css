@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+a.skip {
+    position: absolute;  /* Off-screen by default */
+    left: -9999px;
+    top: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+a.skip:focus {
+    left: 6px;      /* Positions on-screen on Tab focus */
+      top: 6px;
+      width: auto;
+      height: auto;
+      padding: 12px 16px;
+      background: #007cba;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    background-color: antiquewhite;
+    padding: 5px;
+    border: 1px solid gainsboro;
+    border-radius: 5px;
+    position: sticky;
+    top: 0%;
+    margin: 10px;
+}
+
+nav img {
+    border-radius: 5px;
+}
+
+ul {
+    display: flex;
+    column-gap: 100px;
+    align-items: center;
+    list-style: none;
+    font-size: x-large;
+}
+
+li a {
+    text-decoration: none;
+    color: rgb(6, 74, 161);
+    font-family: sans-serif;
+    padding: 10px;
+    border-radius: 10px;
+}
+    li a:hover {
+    color: rgb(174, 49, 49);
+    background-color:  rgb(252, 225, 195);
+}
+li a:active {
+    color:  rgb(6, 74, 161);
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    font-family: sans-serif;
+    color: brown;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+    row-gap: 50px;
+    align-items: baseline;
+    justify-items: center;
+    background-color: aquamarine;
+    margin: 10px;
+    border-radius: 5px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+div.item {
+    margin: 5px;
+}
+
+img.item1 {
+    border-radius: 5px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    font-family: sans-serif;
+    font-size: large;
+    background-color: bisque;
+    margin: 10px;
+    padding: 5px;
+
+}
+
+div.item:hover {
+    /*scale: 1.125;
+    transition: scale 0.2s ease-in;
+    box-shadow: 5px 5px 7px rgba(0, 0, 0, 0.5), 
+              Shadow to the left (negative horizontal offset)
+              -5px -5px 7px rgba(0, 0, 0, 0.5);
+    transition: box-shadow 0.19s ease-in-out;*/
+    animation: anime 0.2s ease-in-out 0.1s 1 forwards;
+}
+
+@keyframes anime {
+    from {}
+
+    to {
+        scale: 1.25;
+        box-shadow: 5px 0px 7px rgba(0, 0, 0, 0.5),
+            /* Shadow to the left (negative horizontal offset) */
+            -5px 0px 7px rgba(0, 0, 0, 0.5),
+            0px 5px 7px rgba(0, 0, 0, 0.5),
+            0px -5px 7px rgba(0, 0, 0, 0.5);
+    }
+}
